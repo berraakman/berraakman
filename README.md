@@ -11,6 +11,13 @@ I build AI agents and end-to-end LLM, RAG and vision-language systems, and I tes
 
 ## Featured AI projects
 
+### ✈️ [VLM-Assisted UAV Flight](https://github.com/berraakman/iha-vlm-ucus)
+*Team course project in robot design*
+
+Turns Turkish mission text into autonomous flight for a simulated fixed-wing UAV. A local VLM proposes goals, and its claims are checked against camera coverage before they reach the planner. I work on the VLM interpreter, claim verification and explainability.
+
+`VLM` `Ollama` `Explainable AI` `Simulation`
+
 ### 🛰️ Airspace Threat Detection and Decision Support
 *MEVZUU team project, private repo*
 
